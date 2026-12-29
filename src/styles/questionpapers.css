@@ -1,0 +1,401 @@
+/* ================================
+   PYQ PAGE – MATCH RESOURCES PAGE
+================================ */
+
+.question-papers-page .resources-section {
+    margin-top: 15px;
+}
+
+.question-papers-page .resources-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.question-papers-page .resources-heading h2 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.question-papers-page .resources-heading p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.question-papers-page .resource-count {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+/* Search */
+
+.question-papers-page .resource-search {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    max-width: 430px;
+    padding: 12px 14px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: white;
+    color: var(--text-secondary);
+}
+
+.question-papers-page .resource-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 12px;
+}
+
+/* PYQ Cards */
+
+.question-papers-page .resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.question-papers-page .resource-card {
+    min-width: 0;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    min-height: 245px;
+}
+
+.question-papers-page .resource-card-icon {
+    color: var(--primary);
+    margin-bottom: 23px;
+}
+
+.question-papers-page .resource-category {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.question-papers-page .resource-card h3 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.question-papers-page .resource-description {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.question-papers-page .resource-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.question-papers-page .resource-card-footer span {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.question-papers-page .resource-card-footer button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Messages and Empty State */
+
+.question-papers-page .resource-message,
+.question-papers-page .resource-error {
+    padding: 25px 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.question-papers-page .resource-error {
+    color: #bd4c43;
+}
+
+.question-papers-page .resource-empty {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 45px 20px;
+    text-align: center;
+    color: var(--primary);
+}
+
+.question-papers-page .resource-empty h3 {
+    color: var(--text-primary);
+    font-size: 16px;
+    margin: 15px 0 8px;
+}
+
+.question-papers-page .resource-empty p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+/* Upload Section */
+
+.question-papers-page .upload-section {
+    margin-bottom: 24px;
+}
+
+.question-papers-page .resource-upload-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.question-papers-page .resource-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.question-papers-page .resource-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.question-papers-page .resource-form-group input,
+.question-papers-page .resource-form-group textarea,
+.question-papers-page .resource-form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.question-papers-page .resource-form-group textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+.question-papers-page .resource-form-group input:focus,
+.question-papers-page .resource-form-group textarea:focus,
+.question-papers-page .resource-form-group select:focus {
+    border-color: var(--primary);
+}
+
+/* Custom PYQ Upload Button */
+
+.question-papers-page .upload-section .resource-upload-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 220px;
+    min-width: 220px;
+    max-width: 220px;
+    height: 45px;
+    min-height: 45px;
+    padding: 0 16px;
+    margin: 0;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    box-sizing: border-box;
+    margin-top: 26px;
+}
+
+.question-papers-page .upload-section .resource-upload-button:hover {
+    background: var(--primary-dark);
+}
+
+.question-papers-page .upload-section .resource-upload-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Success Message */
+
+.question-papers-page .resource-success {
+    margin-bottom: 16px;
+    color: #27845b;
+    font-size: 14px;
+}
+
+/* Edit and Delete Actions */
+
+.question-papers-page .resource-manage-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.question-papers-page .resource-manage-actions button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: white;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.question-papers-page .resource-manage-actions button:hover {
+    background: var(--primary-light);
+    border-color: var(--primary);
+}
+
+.question-papers-page .resource-manage-actions .resource-delete-button {
+    color: #c44f4f;
+}
+
+.question-papers-page .resource-manage-actions .resource-delete-button:hover {
+    background: #fff1f1;
+    border-color: #e7bcbc;
+}
+
+/* Edit Modal */
+
+.question-papers-page .resource-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(25, 38, 48, 0.45);
+}
+
+.question-papers-page .resource-edit-modal {
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 16px 50px rgba(30, 45, 55, 0.16);
+}
+
+.question-papers-page .resource-modal-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.question-papers-page .resource-modal-heading h2 {
+    margin: 0 0 5px;
+    font-size: 19px;
+    color: var(--text-primary);
+}
+
+.question-papers-page .resource-modal-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.question-papers-page .resource-modal-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    border: none;
+    border-radius: 7px;
+    background: #f5f7f8;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.question-papers-page .resource-edit-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.question-papers-page .resource-edit-modal small {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.question-papers-page .resource-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.question-papers-page .resource-cancel-button {
+    padding: 11px 17px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: white;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.question-papers-page .resource-cancel-button:hover {
+    background: #f5f7f8;
+}
+
+.question-papers-page .resource-modal-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .question-papers-page .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .question-papers-page .resource-upload-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .question-papers-page .resource-edit-modal {
+        padding: 20px;
+    }
+}
