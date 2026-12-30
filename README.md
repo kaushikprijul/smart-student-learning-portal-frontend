@@ -21,3 +21,5 @@ A React-based student learning portal providing a centralized platform for acces
 *✦ Learn smarter · Stay organized · Grow further ✦*
 
 </div>
+
+---
